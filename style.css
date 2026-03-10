@@ -1,0 +1,36 @@
+.header{
+    background-color: rgb(213, 11, 186);
+    width:300px;
+    height: 520px;
+    border: 1px solid white(0, 0, 0, 0.627);
+    border-radius: 8px;
+    overflow: hidden;
+
+}
+.img{
+    width:90px;
+    height:90px;
+    margin:20px 100px;
+    padding-top: 30px;
+    display:block
+
+    
+}
+p{
+    text-align: center;
+    color: white;
+}
+.h{
+   color: white;
+   margin:50px;
+}
+.btn{
+ margin:5px 5px;
+ padding: 8px;
+ border-radius: 50px;
+ border: none;
+ color:rgb(231, 12, 198);
+ background-color: white;
+ width: 200px;
+}
+
